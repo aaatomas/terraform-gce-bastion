@@ -1,0 +1,24 @@
+project_id = "your-gcp-project-id"
+region     = "europe-north1"
+zone       = "europe-north1-a"
+
+# Restrict who can reach port 22
+allowed_ssh_cidr_blocks = ["203.0.113.10/32"]
+
+# If regional SSD quota (SSD_TOTAL_GB) is full, use standard disk instead of balanced:
+# boot_disk_type = "pd-standard"
+
+# Startup script installs postgresql-client by default; set false to skip:
+# install_postgresql_client = false
+
+# Google Cloud CLI on the VM (large package). For gcloud API access, widen scopes and grant IAM on the bastion SA:
+# install_gcloud_cli = true
+# service_account_scopes = ["https://www.googleapis.com/auth/cloud-platform"]
+# bastion_project_iam_roles = ["roles/compute.viewer"]
+
+# kubectl (stable binary from dl.k8s.io):
+# install_kubectl = true
+
+# Optional: custom VPC
+# network_name    = "my-vpc"
+# subnetwork_name = "my-subnet"

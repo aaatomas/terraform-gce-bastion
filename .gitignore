@@ -1,0 +1,18 @@
+# Local Terraform dirs and state (never commit)
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.*.log
+*.tfvars
+!terraform.tfvars.example
+.terraformrc
+terraform.rc
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.plan
+*.plan
+.terraform.tfstate.lock.info
+tfplan
+*.tfplan
