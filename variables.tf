@@ -28,15 +28,16 @@ variable "machine_type" {
 }
 
 variable "network_name" {
-  description = "VPC network name. Use 'default' for the default VPC."
+  description = "VPC network name."
   type        = string
-  default     = "default"
+  default     = "mida-prod-gke-vpc"
 }
 
 variable "subnetwork_name" {
-  description = "Subnet name (must exist in the chosen region). Null uses the default subnetwork for the region."
+  description = "Subnet name in var.region (must exist). Required for custom-subnet VPCs; for default VPC with automatic subnets you can set null to omit."
   type        = string
-  default     = null
+  default     = "mida-prod-gke-subnet"
+  nullable    = true
 }
 
 variable "allowed_ssh_cidr_blocks" {
